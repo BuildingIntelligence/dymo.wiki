@@ -4,12 +4,12 @@
 
 ## Example Node C++ addons
 
-https://github.com/springmeyer/node-addon-example
-http://cylonjs.com/blog/2014/11/19/creating-multiplatform-precompiled-binaries-for-node-modules/
-https://github.com/mapbox/node-pre-gyp/wiki/Modules-using-node-pre-gyp
+* https://github.com/springmeyer/node-addon-example
+* http://cylonjs.com/blog/2014/11/19/creating-multiplatform-precompiled-binaries-for-node-modules/
+* https://github.com/mapbox/node-pre-gyp/wiki/Modules-using-node-pre-gyp
 
 ## General Tutorials on creating Node.js modules
 
-https://docs.npmjs.com/
-https://quickleft.com/blog/creating-and-publishing-a-node-js-module/
-http://www.sitepoint.com/beginners-guide-node-package-manager/
+* https://docs.npmjs.com/
+* https://quickleft.com/blog/creating-and-publishing-a-node-js-module/
+* http://www.sitepoint.com/beginners-guide-node-package-manager/
