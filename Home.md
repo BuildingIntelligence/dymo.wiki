@@ -1,6 +1,8 @@
-# Development Notes
+# Resources
 
-[node-pre-gyp](https://github.com/mapbox/node-pre-gyp/) is a Node.js tool for easy binary deployment of C++ addons.
+* https://github.com/fcanas/node-native-boilerplate
+  * This repository serves as a nearly minimal native extension built on Nan with enough tooling to also make it a great starting point for more complex projects.
+* [node-pre-gyp](https://github.com/mapbox/node-pre-gyp/) is a Node.js tool for easy binary deployment of C++ addons.
 
 ## Example Node C++ addons
 
