@@ -1,8 +1,11 @@
 # Resources
 
+* [Dymo Windows SDK Download](http://www.dymo.com/en-US/dymo-user-guides/dymo-user-guides/dymo-label-v8-software-developers-kit-dymo-sdk-v8-windows-p)
+* [Dymo LabelWriter v8.5.1 Download](http://download.dymo.com/dymo/Software/Win/DLS8Setup.8.5.1.exe)
 * https://github.com/fcanas/node-native-boilerplate
   * This repository serves as a nearly minimal native extension built on Nan with enough tooling to also make it a great starting point for more complex projects.
 * [node-pre-gyp](https://github.com/mapbox/node-pre-gyp/) is a Node.js tool for easy binary deployment of C++ addons.
+* Official [Node Addon Examples](https://github.com/nodejs/node-addon-examples)
 
 ## Example Node C++ addons
 
