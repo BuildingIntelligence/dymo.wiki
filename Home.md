@@ -6,6 +6,8 @@
   * This repository serves as a nearly minimal native extension built on Nan with enough tooling to also make it a great starting point for more complex projects.
 * [node-pre-gyp](https://github.com/mapbox/node-pre-gyp/) is a Node.js tool for easy binary deployment of C++ addons.
 * Official [Node Addon Examples](https://github.com/nodejs/node-addon-examples)
+* https://developers.google.com/v8/embed#templates
+* https://github.com/nodejs/nan
 
 ## Example Node C++ addons
 
