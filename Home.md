@@ -20,3 +20,7 @@
 * https://docs.npmjs.com/
 * https://quickleft.com/blog/creating-and-publishing-a-node-js-module/
 * http://www.sitepoint.com/beginners-guide-node-package-manager/
+
+## C# and .Net
+
+* https://github.com/tjanczuk/edge
